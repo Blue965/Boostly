@@ -55,7 +55,7 @@ export const Sidebar: React.FC = () => {
           <Link to="/dashboard" className="flex items-center gap-3">
             <span>
               <BrandLogo size="medium" />
-              <span className="mt-0.5 block text-[10px] text-slate-500">Creator workspace</span>
+              <span className="mt-0.5 block text-[10px] text-slate-500">Espace créateur</span>
             </span>
           </Link>
         </div>
@@ -87,7 +87,7 @@ export const Sidebar: React.FC = () => {
         </div>
 
         <div className="mt-auto space-y-4 p-4">
-          <div className="overflow-hidden rounded-2xl border border-blue-400/15 bg-gradient-to-br from-blue-500/[0.13] to-indigo-500/[0.04] p-4">
+          <div className="overflow-hidden rounded-2xl border border-blue-400/15 bg-blue-500/[0.07] p-4">
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-400/15 text-blue-200"><NavIcon name="ai" /></div>
             <p className="mt-3 text-xs font-semibold text-white">Une page qui progresse.</p>
             <p className="mt-1 text-[10px] leading-4 text-slate-400">Découvrez les conseils de Boost AI pour votre audience.</p>
@@ -95,7 +95,7 @@ export const Sidebar: React.FC = () => {
           </div>
 
           <div className="flex items-center gap-3 border-t border-white/[0.07] pt-4">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-cyan-300 to-blue-600 text-xs font-bold text-slate-950">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-cyan-300 text-xs font-bold text-slate-950">
               {displayName.charAt(0).toUpperCase()}
             </span>
             <span className="min-w-0 flex-1">
